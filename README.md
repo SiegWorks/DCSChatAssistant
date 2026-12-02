@@ -80,12 +80,27 @@ Download the installer from the Releases page.
 
 [Download DCS Chat Assistant](https://github.com/SiegWorks/DCSChatAssistant/releases)
 
+
 ## User Manuals
 
-User manuals are available in multiple languages.
-
 Please read the user manual before installing and configuring
-the application.
+DCS Chat Assistant.
+
+| Language | Download |
+|---|---|
+| English | [PDF](Manuals/DCSChatAssistantEN.pdf) |
+| 日本語 (Japanese) | [PDF](Manuals/DCSChatAssistantJA.pdf) |
+| 繁體中文 (Traditional Chinese - Taiwan) | [PDF](Manuals/DCSChatAssistantZH-TW.pdf) |
+| Deutsch (German) | [PDF](Manuals/DCSChatAssistantDE.pdf) |
+| Français (French) | [PDF](Manuals/DCSChatAssistantFR.pdf) |
+| 한국어 (Korean) | [PDF](Manuals/DCSChatAssistantKO.pdf) |
+| Español (Spanish) | [PDF](Manuals/DCSChatAssistantES.pdf) |
+| Português (Brazilian Portuguese) | [PDF](Manuals/DCSChatAssistantPT-BR.pdf) |
+| Italiano (Italian) | [PDF](Manuals/DCSChatAssistantIT.pdf) |
+| Polski (Polish) | [PDF](Manuals/DCSChatAssistantPL.pdf) |
+| Türkçe (Turkish) | [PDF](Manuals/DCSChatAssistantTR.pdf) |
+
+The application's user interface is in English.
 
 ## OpenAI API Costs
 
