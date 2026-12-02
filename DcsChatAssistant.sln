@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 18.0.0.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DcsChatAssistant", "DcsChatAssistant\DcsChatAssistant.csproj", "{C4A3C4B1-0DA2-4B93-9E25-4D68C5F6A311}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Installer", "Installer", "{F3D3E5A1-AB17-4A7A-9B8E-EC0C0138D100}"
+ ProjectSection(SolutionItems) = preProject
+  Installer\DCSChatAssistant.iss = Installer\DCSChatAssistant.iss
+  Installer\BuildInstaller.bat = Installer\BuildInstaller.bat
+  Installer\README.md = Installer\README.md
+ EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Manuals", "Manuals", "{B9810D42-8B49-4DF2-8C77-194C5A090E31}"
+ ProjectSection(SolutionItems) = preProject
+  Manuals\README.md = Manuals\README.md
+ EndProjectSection
+EndProject
+Global
+ GlobalSection(SolutionConfigurationPlatforms) = preSolution
+  Debug|Any CPU = Debug|Any CPU
+  Release|Any CPU = Release|Any CPU
+ EndGlobalSection
+ GlobalSection(ProjectConfigurationPlatforms) = postSolution
+  {C4A3C4B1-0DA2-4B93-9E25-4D68C5F6A311}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {C4A3C4B1-0DA2-4B93-9E25-4D68C5F6A311}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {C4A3C4B1-0DA2-4B93-9E25-4D68C5F6A311}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {C4A3C4B1-0DA2-4B93-9E25-4D68C5F6A311}.Release|Any CPU.Build.0 = Release|Any CPU
+ EndGlobalSection
+EndGlobal

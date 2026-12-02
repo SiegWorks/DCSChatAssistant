@@ -1,0 +1,14 @@
+-- File: Window.dlg
+-- Version: 0.1.44
+local function bounds(x,y,w,h) return {x=x,y=y,w=w,h=h} end
+local function edit(x,y,w,h,text,ro,multi)
+ return {type="EditBox",params={bounds=bounds(x,y,w,h), text=text, readOnly=ro, multiline=multi, textWrapping=multi, enabled=true, visible=true, numeric=false,password=false},skin={params={name="editBoxNew"}}}
+end
+local function button(x,y,w,h,text)
+ return {type="Button",params={bounds=bounds(x,y,w,h),text=text,enabled=true,visible=true},skin={params={name="buttonSkinAwacs"}}}
+end
+dialog={type="Window",params={bounds={bounds(100,100,640,460)},text="DCS Chat Assistant",draggable=true,resizable=true,offscreen=false,enabled=true,hasCursor=true,modal=false,lockFlow=false,zOrder=112},skin={params={name="windowSkin"},skins={header={skinData={params={hasCloseButton=false}}}}},children={
+ JP=edit(8,380,570,18,"",false,false), EN=edit(8,402,570,32,"",false,true),
+ Translate=button(582,380,50,15,"Translate"), All=button(582,401,50,15,"2ALL"), Team=button(582,419,50,15,"2Allies"), ScrollUp=button(610,8,22,24,"▲"), ScrollDown=button(610,344,22,24,"▼"), ScrollBefore=button(610,32,22,1,""), ScrollThumb=button(610,33,22,30,"━"), ScrollAfter=button(610,63,22,1,"")}}
+dialog.children.HistoryViewport={type="Panel",params={bounds=bounds(4,8,606,350),visible=true,enabled=true},skin={params={name="panel"}},children={}}
+for i=1,50 do dialog.children.HistoryViewport.children['History'..i]=edit(0,(i-1)*18,606,17,"",true,true) end

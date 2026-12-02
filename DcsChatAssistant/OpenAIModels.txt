@@ -1,0 +1,4 @@
+ModelId,InputPrice,OutputPrice,CachedInputPrice,SupportedEfforts
+gpt-6-luna,0.10,0.50,0.01,none|low|medium
+gpt-5.6-luna,0.20,1.20,0.02,none|low|medium
+gpt-6.1-terra,1.00,5.00,0.05,none|low|medium
