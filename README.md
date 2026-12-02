@@ -15,6 +15,26 @@ messages in your selected target language.
 Translations can be displayed in both the Windows application
 and the DCS in-game window, including VR environments.
 
+## Screenshots
+
+Real-time chat translation in DCS World multiplayer.
+
+### Japanese
+
+![Japanese](images/dcs-chat-assistant-demo-ja.png)
+
+### French
+
+![French](images/dcs-chat-assistant-demo-fr.png)
+
+### Turkish
+
+![Turkish](images/dcs-chat-assistant-demo-tr.png)
+
+### Traditional Chinese (Taiwan)
+
+![Traditional Chinese](images/dcs-chat-assistant-demo-zh-tw.png)
+
 ## Features
 
 - Real-time automatic translation of multiplayer chat
