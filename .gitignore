@@ -424,3 +424,20 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+
+# DCS Chat Assistant - Installer build output
+/Installer/Publish/
+/Installer/Output/
+
+# Local settings and chat logs
+settings.json
+*.jsonl
+*.log
+
+# Local build scripts
+●All.bat
+
+# Local secrets
+.env
+.env.local
